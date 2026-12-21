@@ -70316,8 +70316,8 @@
     "53a1e118730b84db",
     "82ce100c0bce8c34"
   ],
-  "last_run": "2026-12-21T06:39:35.324399+00:00",
-  "run_count": 20122,
+  "last_run": "2026-12-21T06:46:14.534504+00:00",
+  "run_count": 20123,
   "alert_history": [
     {
       "timestamp": "2026-12-20T23:57:44.054357+00:00",
@@ -112809,13 +112809,6 @@
   ],
   "run_history": [
     {
-      "timestamp": "2026-12-20T20:05:36.635152+00:00",
-      "status": "success",
-      "source": "coingecko",
-      "coins": 68,
-      "alerts": 0
-    },
-    {
       "timestamp": "2026-12-20T20:11:25.320696+00:00",
       "status": "success",
       "source": "coingecko",
@@ -113507,6 +113500,14 @@
       "source": "coingecko",
       "coins": 68,
       "alerts": 0
+    },
+    {
+      "timestamp": "2026-12-21T06:46:14.534520+00:00",
+      "status": "fail",
+      "source": "none",
+      "coins": 0,
+      "alerts": 0,
+      "error": "all price sources failed"
     }
   ],
   "tv_signals": [],

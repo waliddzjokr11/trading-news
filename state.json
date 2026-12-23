@@ -70354,7 +70354,6 @@
     }
   },
   "seen_news_hashes": [
-    "7732d7af3d7fd054",
     "5a55597bb7352ff2",
     "473e3274c5a42811",
     "7b43651bfa5be0a2",
@@ -70395,8 +70394,8 @@
     "7db51bb113934cd5",
     "4cc7355dc934cdf2"
   ],
-  "last_run": "2026-12-23T11:46:24.673035+00:00",
-  "run_count": 20695,
+  "last_run": "2026-12-23T11:53:14.711681+00:00",
+  "run_count": 20696,
   "alert_history": [
     {
       "timestamp": "2026-12-23T06:10:49.014157+00:00",
@@ -106448,13 +106447,6 @@
   ],
   "run_history": [
     {
-      "timestamp": "2026-12-23T02:33:36.475722+00:00",
-      "status": "success",
-      "source": "coingecko",
-      "coins": 68,
-      "alerts": 0
-    },
-    {
       "timestamp": "2026-12-23T02:39:11.225880+00:00",
       "status": "success",
       "source": "coingecko",
@@ -107146,6 +107138,14 @@
       "source": "coingecko",
       "coins": 68,
       "alerts": 0
+    },
+    {
+      "timestamp": "2026-12-23T11:53:14.711696+00:00",
+      "status": "fail",
+      "source": "none",
+      "coins": 0,
+      "alerts": 0,
+      "error": "all price sources failed"
     }
   ],
   "tv_signals": [],
@@ -107166,10 +107166,6 @@
     "locked": 26
   },
   "seen_news_meta": {
-    "7732d7af3d7fd054": {
-      "timestamp": "2026-12-22T11:49:24.252569+00:00",
-      "count": 32
-    },
     "5a55597bb7352ff2": {
       "timestamp": "2026-12-22T11:55:42.896054+00:00",
       "count": 36
